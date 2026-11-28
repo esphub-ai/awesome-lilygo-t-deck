@@ -5,5 +5,9 @@
   "boards": [
     "lilygo/t-deck"
   ],
-  "upstream": "https://github.com/Xinyuan-LilyGO/T-Deck/blob/9aac147a313975ad063594b3fe11e28a96d94936/examples/HelloWorld/HelloWorld.ino"
+  "upstream": "https://github.com/Xinyuan-LilyGO/T-Deck/blob/9aac147a313975ad063594b3fe11e28a96d94936/examples/HelloWorld/HelloWorld.ino",
+  "tags": [
+    "example"
+  ],
+  "author_id": "lilygo"
 }
