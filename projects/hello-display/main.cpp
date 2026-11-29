@@ -5,6 +5,7 @@
 extern "C" void app_main(void)
 {
     ESP_ERROR_CHECK(eh_agent_start());
+    ESP_ERROR_CHECK(eh_manage_wifi());
     example_output(GPIO_NUM_10, 1); // Peripheral power
     example_output(GPIO_NUM_39, 1); // SD chip select
     example_output(GPIO_NUM_9, 1);  // Radio chip select
