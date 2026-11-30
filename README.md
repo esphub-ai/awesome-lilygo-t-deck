@@ -54,3 +54,7 @@ To onboard a new project locally without an `id`, create `projects/<slug>/projec
 ```bash
 ESPHUB_API_KEY=ak_... node scripts/publish.mjs register --project <slug>
 ```
+
+## Return to EspHub Bootloader
+
+For an in-app **Return to EspHub Bootloader** action, include `eh_agent.h` and call `eh_enter_bootloader()` after `eh_agent_start()` succeeds. The device restarts on success. If the call returns an error, report it in the application.
